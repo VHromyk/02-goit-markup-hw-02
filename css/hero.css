@@ -1,0 +1,24 @@
+.hero {
+    background-color: #2E2F42;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.07;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.hero-button {
+    background-color: #4D5AE5;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.hero-button:hover,
+.hero-button:focus,
+.hero-button:active {
+    background-color: #404BBF;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,27 @@
+.team {
+    background-color: #F4F4FD;
+}
+
+.team-title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.11;
+    text-align: center;
+    color: #2E2F42;
+}
+
+.team-item {
+    background-color: #FFFFFF;
+}
+
+.team-item-title {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #2e2f42;
+    text-align: center;
+}
+
+.team-item-text {
+    text-align: center;
+}

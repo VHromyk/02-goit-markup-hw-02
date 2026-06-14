@@ -11,9 +11,11 @@
 }
 
 .hero-button {
+    font-weight: 500;
     background-color: #4D5AE5;
     color: #FFFFFF;
     cursor: pointer;
+    letter-spacing: 0.04em;
 }
 
 .hero-button:hover,
